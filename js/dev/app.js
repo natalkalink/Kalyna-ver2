@@ -112,7 +112,10 @@ function menuInit() {
     }
   });
 }
-document.querySelector("[data-fls-menu]") ? window.addEventListener("load", menuInit) : null;
+document.querySelector("[data-fls-menu]") ? (
+  // window.addEventListener('load', menuInit) : null
+  document.addEventListener("DOMContentLoaded", menuInit)
+) : null;
 const header = document.querySelector(".header");
 window.addEventListener("scroll", function() {
   if (header) {

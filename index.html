@@ -5,12 +5,12 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<link rel="shortcut icon" href="./assets/img/favicon.jpg">
 		<title>Ukrainischer Chor Kalyna</title>
-		<script type="module" crossorigin="" src="./js/index.min.js?v=1759487113368"></script>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1759855194907"></script>
 		<link rel="modulepreload" crossorigin="" href="./js/app.min.js">
 		<link rel="modulepreload" crossorigin="" href="./js/slider.min.js">
-		<link rel="stylesheet" crossorigin="" href="./css/app.min.css?v=1759487113368">
-		<link rel="stylesheet" crossorigin="" href="./css/slider.min.css?v=1759487113368">
-		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1759487113368">
+		<link rel="stylesheet" crossorigin="" href="./css/app.min.css?v=1759855194907">
+		<link rel="stylesheet" crossorigin="" href="./css/slider.min.css?v=1759855194907">
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1759855194907">
 		<link rel="preload" as="style" href="./css/webfonts.min.css">
 		<link rel="stylesheet" media="print" onload="this.onload=null;this.removeAttribute('media');" href="./css/webfonts.min.css">
 	</head>
@@ -21,21 +21,10 @@
 					<a href="index.html" class="header__logo logo">
 						<picture>
 							<source media="(max-width: 400px)" srcset="./assets/img/Kalyna-logo-400.webp" type="image/webp">
+							<source media="(max-width: 600px)" srcset="./assets/img/Kalyna-logo-600.webp" type="image/webp">
 							<img alt="Logo" src="./assets/img/Kalyna-logo.webp">
 						</picture>
 					</a>
-					<!--
-<if condition="'true' === 'true'">
-<div class="header__logo logo">
-<img src="@img/Kalyna-logo.png" alt="Logo">
-</div>
-</if>
-<else>
-<a href="index.html" class="header__logo logo">
-<img src="@img/Kalyna-logo.png" alt="Logo">
-</a>
-</else>
--->
 					<div class="header__navigation">
 						<div class="header__menu menu">
 							<nav class="menu__body">
@@ -60,14 +49,22 @@
 										<a href="home-ua.html" class="lang-switcher__item lang-switcher__item--ua">UA</a>
 									</li>
 								</ul>
+								<div class="menu__social social social--mobile-only">
+									<a href="https://www.youtube.com/@chorkalyna9679/videos" target="_blank" class="social__item">
+										<img src="./assets/img/icons/yt.svg" alt="icon">
+									</a>
+									<a href="https://www.facebook.com/share/1R7UYToxGK/" target="_blank" class="social__item">
+										<img src="./assets/img/icons/fb.svg" alt="icon">
+									</a>
+									<a href="https://www.instagram.com/chor_kalyna_hannover?igsh=MWtpY3Bhd2wyNHhhcg==" target="_blank" class="social__item">
+										<img src="./assets/img/icons/inst.svg" alt="icon">
+									</a>
+									<a href="https://www.tiktok.com/@chorkalyna?_t=ZN-8yH40dKF5ba&_r=1" target="_blank" class="social__item">
+										<img src="./assets/img/icons/tiktok.svg" alt="icon">
+									</a>
+								</div>
 							</nav>
 						</div>
-						<!--
-<fetch url="@components/layout/menu/menu.json">
-<each loop='item in response'>
-</each>
-</fetch>
--->
 						<a href="#sponsors" data-fls-button="" data-fls-scrollto="#sponsors" data-fls-scrollto-header="" class="header__button button">Sponsoring</a>
 						<div class="header__lang lang-switcher">
 							<a href="index.html" class="lang-switcher__item lang-switcher__item--de lang-switcher__item--active">DE</a>
@@ -87,7 +84,7 @@
 								<div class="hero__image">
 									<picture>
 										<source media="(max-width: 400px)" srcset="./assets/img/hero/Sommerkonzert-59-400.webp" type="image/webp">
-										<source media="(max-width: 800px)" srcset="./assets/img/hero/Sommerkonzert-59-800.webp" type="image/webp">
+										<source media="(max-width: 600px)" srcset="./assets/img/hero/Sommerkonzert-59-600.webp" type="image/webp">
 										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Sommerkonzert-59-1200.webp" type="image/webp">
 										<img alt="Image" src="./assets/img/hero/Sommerkonzert-59.webp">
 									</picture>
@@ -97,37 +94,7 @@
 								<div class="hero__image">
 									<picture>
 										<source media="(max-width: 400px)" srcset="./assets/img/hero/Sommerkonzert-63-400.webp" type="image/webp">
-										<source media="(max-width: 800px)" srcset="./assets/img/hero/Sommerkonzert-63-800.webp" type="image/webp">
-										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Sommerkonzert-63-1200.webp" type="image/webp">
-										<img alt="Image" src="./assets/img/hero/Sommerkonzert-63.webp">
-									</picture>
-								</div>
-							</div>
-							<div class="hero__slide swiper-slide">
-								<div class="hero__image">
-									<img src="./assets/img/hero/Kopie%20von%20kalyna%20(19).jpg" alt="Image">
-								</div>
-							</div>
-							<div class="hero__slide swiper-slide">
-								<div class="hero__image">
-									<img src="./assets/img/hero/Copy%20of%20DSC01299.jpeg" alt="Image">
-								</div>
-							</div>
-							<div class="hero__slide swiper-slide">
-								<div class="hero__image">
-									<img src="./assets/img/gallery/Copy%20of%20ukrainische-chor-%20kalyna-hannover-%20(132).jpg" alt="Image">
-								</div>
-							</div>
-							<div class="hero__slide swiper-slide">
-								<div class="hero__image">
-									<img src="./assets/img/hero/Copy%20of%20ukrainische-chor-%20kalyna-hannover-%20(138).jpg" alt="Image">
-								</div>
-							</div>
-							<div class="hero__slide swiper-slide">
-								<div class="hero__image">
-									<picture>
-										<source media="(max-width: 400px)" srcset="./assets/img/hero/Sommerkonzert-63-400.webp" type="image/webp">
-										<source media="(max-width: 800px)" srcset="./assets/img/hero/Sommerkonzert-63-800.webp" type="image/webp">
+										<source media="(max-width: 600px)" srcset="./assets/img/hero/Sommerkonzert-63-600.webp" type="image/webp">
 										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Sommerkonzert-63-1200.webp" type="image/webp">
 										<img alt="Image" src="./assets/img/hero/Sommerkonzert-63.webp">
 									</picture>
@@ -136,21 +103,76 @@
 							<div class="hero__slide swiper-slide">
 								<div class="hero__image">
 									<picture>
-										<source media="(max-width: 400px)" srcset="./assets/img/hero/Sommerkonzert-63-400.webp" type="image/webp">
-										<source media="(max-width: 800px)" srcset="./assets/img/hero/Sommerkonzert-63-800.webp" type="image/webp">
-										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Sommerkonzert-63-1200.webp" type="image/webp">
-										<img alt="Image" src="./assets/img/hero/Sommerkonzert-63.webp">
+										<source media="(max-width: 400px)" srcset="./assets/img/hero/Hero-alle-400.webp" type="image/webp">
+										<source media="(max-width: 600px)" srcset="./assets/img/hero/Hero-alle-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Hero-alle-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/hero/Hero-alle.webp">
+									</picture>
+								</div>
+							</div>
+							<div class="hero__slide swiper-slide">
+								<div class="hero__image">
+									<picture>
+										<source media="(max-width: 400px)" srcset="./assets/img/hero/Chor-Kalyna-01-400.webp" type="image/webp">
+										<source media="(max-width: 600px)" srcset="./assets/img/hero/Chor-Kalyna-01-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Chor-Kalyna-01-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/hero/Chor-Kalyna-01.webp">
+									</picture>
+								</div>
+							</div>
+							<div class="hero__slide swiper-slide">
+								<div class="hero__image">
+									<picture>
+										<source media="(max-width: 400px)" srcset="./assets/img/hero/Chor-Kalyna-02-400.webp" type="image/webp">
+										<source media="(max-width: 600px)" srcset="./assets/img/hero/Chor-Kalyna-02-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Chor-Kalyna-02-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/hero/Chor-Kalyna-02.webp">
+									</picture>
+								</div>
+							</div>
+							<div class="hero__slide swiper-slide">
+								<div class="hero__image">
+									<picture>
+										<source media="(max-width: 400px)" srcset="./assets/img/hero/Chor-Kalyna-03-400.webp" type="image/webp">
+										<source media="(max-width: 600px)" srcset="./assets/img/hero/Chor-Kalyna-03-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Chor-Kalyna-03-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/hero/Chor-Kalyna-03.webp">
+									</picture>
+								</div>
+							</div>
+							<div class="hero__slide swiper-slide">
+								<div class="hero__image">
+									<picture>
+										<source media="(max-width: 400px)" srcset="./assets/img/hero/Chor-Kalyna-04-400.webp" type="image/webp">
+										<source media="(max-width: 600px)" srcset="./assets/img/hero/Chor-Kalyna-04-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Chor-Kalyna-04-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/hero/Chor-Kalyna-04.webp">
+									</picture>
+								</div>
+							</div>
+							<div class="hero__slide swiper-slide">
+								<div class="hero__image">
+									<picture>
+										<source media="(max-width: 400px)" srcset="./assets/img/hero/Chor-Kalyna-05-400.webp" type="image/webp">
+										<source media="(max-width: 600px)" srcset="./assets/img/hero/Chor-Kalyna-05-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/hero/Chor-Kalyna-05-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/hero/Chor-Kalyna-05.webp">
 									</picture>
 								</div>
 							</div>
 						</div>
 						<div class="hero__swiper-pagination"></div>
+						<div class="hero__swiper-button-prev swiper-button-prev"></div>
+						<div class="hero__swiper-button-next swiper-button-next"></div>
 					</div>
-					<picture>
-						<source media="(max-width: 400px)" srcset="./assets/img/hero/kalyna-alle-400.webp" type="image/webp">
-						<source media="(max-width: 800px)" srcset="./assets/img/hero/kalyna-alle-800.webp" type="image/webp">
-						<img alt="Image" class="hero__picture" src="./assets/img/hero/kalyna-alle.webp">
-					</picture>
+					<div class="hero__picture">
+						<picture>
+							<source media="(max-width: 400px)" srcset="./assets/img/hero/Hero-alle-400.webp" type="image/webp">
+							<source media="(max-width: 600px)" srcset="./assets/img/hero/Hero-alle-600.webp" type="image/webp">
+							<source media="(max-width: 1200px)" srcset="./assets/img/hero/Hero-alle-1200.webp" type="image/webp">
+							<img alt="Image" src="./assets/img/hero/Hero-alle.webp">
+						</picture>
+					</div>
 					<div class="hero__container">
 						<div class="hero__content">
 							<h1 class="hero__title title title--main">Chor Kalyna</h1>
@@ -173,6 +195,10 @@
 							</div>
 						</div>
 						<div class="events__slider swiper">
+							<!--
+<div class="events__swiper-button-prev swiper-button-prev"></div>
+<div class="events__swiper-button-next swiper-button-next"></div>
+-->
 							<div data-fls-slider="" class="events__wrapper swiper-wrapper">
 								<!-- слайдер -->
 								<div class="events__slide swiper-slide">
@@ -180,7 +206,7 @@
 									<div class="events__image">
 										<picture>
 											<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-											<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+											<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 											<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 											<img alt="Image" src="./assets/img/posters/image-01.webp">
 										</picture>
@@ -201,7 +227,7 @@
 									<div class="events__image">
 										<picture>
 											<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-											<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+											<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 											<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 											<img alt="Image" src="./assets/img/posters/image-01.webp">
 										</picture>
@@ -222,7 +248,7 @@
 									<div class="events__image">
 										<picture>
 											<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-											<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+											<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 											<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 											<img alt="Image" src="./assets/img/posters/image-01.webp">
 										</picture>
@@ -243,7 +269,7 @@
 									<div class="events__image">
 										<picture>
 											<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-											<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+											<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 											<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 											<img alt="Image" src="./assets/img/posters/image-01.webp">
 										</picture>
@@ -305,7 +331,12 @@
 							</div>
 						</div>
 						<div class="about__picture">
-							<img src="./assets/img/about/chor-%20kalyna-hannover-%20(136)%20(1).jpg" alt="Image">
+							<picture>
+								<source media="(max-width: 400px)" srcset="./assets/img/about/Chor-Kalyna-03-400.webp" type="image/webp">
+								<source media="(max-width: 600px)" srcset="./assets/img/about/Chor-Kalyna-03-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/about/Chor-Kalyna-03-1200.webp" type="image/webp">
+								<img alt="Image" src="./assets/img/about/Chor-Kalyna-03.webp">
+							</picture>
 						</div>
 						<div class="about__content">
 							<div class="about__text">
@@ -321,7 +352,7 @@
 										<div class="item__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/about/nata-foto-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/about/nata-foto-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/about/nata-foto-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/about/nata-foto-1200.webp" type="image/webp">
 												<img alt="Image" src="./assets/img/about/nata-foto.webp">
 											</picture>
@@ -343,7 +374,7 @@
 										<div class="item__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/about/mila-2-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/about/mila-2-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/about/mila-2-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/about/mila-2-1200.webp" type="image/webp">
 												<img alt="Image" src="./assets/img/about/mila-2.webp">
 											</picture>
@@ -367,10 +398,27 @@
 								<p>
 									Unser Chor ist mehr als nur Gesang – er ist eine Familie. Jede Probe ist erfüllt von Lachen, Zusammenhalt und Inspiration. Hinter den Kulissen entstehen echte Freundschaften, auf der Bühne entsteht Magie. Wir teilen gemeinsam die Freude an den Auftritten, das Lampenfieber und den warmen Applaus. In jedem Ton steckt ein Stück unserer Seele, in jedem Lied schlägt unser gemeinsames Herz.
 								</p>
+								<p>
+									Unser Chor wurde aus Liebe zur Musik geboren – aus einer kleinen Gruppe von Freunden, die einfach singen wollten. Was als spontane Idee begann, entwickelte sich bald zu einer Gemeinschaft, in der jeder Ton zählt und jedes Lächeln Bedeutung hat.
+								</p>
+								<p>
+									Mit der Zeit kamen neue Stimmen hinzu, und aus den ersten Proben wurden echte Auftritte. Wir sangen auf kleinen Bühnen, bei Festivals und Feiern, und jedes Mal wuchs unsere Begeisterung. Musik wurde zu unserer gemeinsamen Sprache, die Herzen öffnet und Menschen verbindet.
+								</p>
+								<p>
+									Heute ist unser Chor ein Ort der Freude, Freundschaft und Kreativität. Bei uns herrscht eine besondere Atmosphäre – wir lachen, träumen, lernen voneinander und genießen jede Minute gemeinsam. Unsere Proben sind wie kleine Reisen in die Welt der Harmonie.
+								</p>
+								<p>
+									Wir glauben, dass Musik die Seele berührt und Erinnerungen schafft, die bleiben. Unsere Geschichte geht weiter – mit jedem Lied, jeder Stimme und jedem neuen Abenteuer auf der Bühne.
+								</p>
 							</div>
 						</div>
 						<div class="about__picture">
-							<img src="./assets/img/about/chor-%20kalyna-hannover-%20(153).jpg" alt="Image">
+							<picture>
+								<source media="(max-width: 400px)" srcset="./assets/img/about/Chor-Kalyna-02-400.webp" type="image/webp">
+								<source media="(max-width: 600px)" srcset="./assets/img/about/Chor-Kalyna-02-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/about/Chor-Kalyna-02-1200.webp" type="image/webp">
+								<img alt="Image" src="./assets/img/about/Chor-Kalyna-02.webp">
+							</picture>
 						</div>
 						<div class="about__content">
 							<div class="about__text">
@@ -421,7 +469,12 @@
 							</div>
 						</div>
 						<div class="about__picture">
-							<img src="./assets/img/about/chor-%20kalyna-hannover-%20(176).jpg" alt="Image">
+							<picture>
+								<source media="(max-width: 400px)" srcset="./assets/img/about/Chor-Kalyna-01-400.webp" type="image/webp">
+								<source media="(max-width: 600px)" srcset="./assets/img/about/Chor-Kalyna-01-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/about/Chor-Kalyna-01-1200.webp" type="image/webp">
+								<img alt="Image" src="./assets/img/about/Chor-Kalyna-01.webp">
+							</picture>
 						</div>
 					</div>
 				</section>
@@ -437,53 +490,71 @@
 						</div>
 						<div class="gallery__grid" id="galleryGrid">
 							<div class="gallery__image-wrapper">
-								<img class="gallery__image" src="./assets/img/gallery/Copy%20of%20ukrainische-chor-%20kalyna-hannover-%20(129)%20(1).jpg" alt="Image">
-							</div>
-							<div class="gallery__image-wrapper">
-								<img class="gallery__image" src="./assets/img/gallery/Copy%20of%20ukrainische-chor-%20kalyna-hannover-%20(191).jpg" alt="Image">
-							</div>
-							<div class="gallery__image-wrapper">
 								<picture>
-									<source media="(max-width: 400px)" srcset="./assets/img/gallery/photo_2025-09-25_16-55-56-400.webp" type="image/webp">
-									<source media="(max-width: 800px)" srcset="./assets/img/gallery/photo_2025-09-25_16-55-56-800.webp" type="image/webp">
-									<img class="gallery__image" alt="Image" src="./assets/img/gallery/photo_2025-09-25_16-55-56.webp">
-								</picture>
-							</div>
-							<div class="gallery__image-wrapper">
-								<img class="gallery__image" src="./assets/img/gallery/Copy%20of%20ukrainische-chor-%20kalyna-hannover-%20(132).jpg" alt="Image">
-							</div>
-							<div class="gallery__image-wrapper">
-								<picture>
-									<source media="(max-width: 400px)" srcset="./assets/img/gallery/photo_2025-09-25_16-54-46-400.webp" type="image/webp">
-									<source media="(max-width: 800px)" srcset="./assets/img/gallery/photo_2025-09-25_16-54-46-800.webp" type="image/webp">
-									<source media="(max-width: 1200px)" srcset="./assets/img/gallery/photo_2025-09-25_16-54-46-1200.webp" type="image/webp">
-									<img class="gallery__image" alt="Image" src="./assets/img/gallery/photo_2025-09-25_16-54-46.webp">
+									<source media="(max-width: 400px)" srcset="./assets/img/gallery/Chor-Kalyna-01-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/gallery/Chor-Kalyna-01-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/gallery/Chor-Kalyna-01-1200.webp" type="image/webp">
+									<img class="gallery__image" alt="Image" src="./assets/img/gallery/Chor-Kalyna-01.webp">
 								</picture>
 							</div>
 							<div class="gallery__image-wrapper">
 								<picture>
-									<source media="(max-width: 400px)" srcset="./assets/img/gallery/photo_2025-09-25_17-52-07-400.webp" type="image/webp">
-									<source media="(max-width: 800px)" srcset="./assets/img/gallery/photo_2025-09-25_17-52-07-800.webp" type="image/webp">
-									<source media="(max-width: 1200px)" srcset="./assets/img/gallery/photo_2025-09-25_17-52-07-1200.webp" type="image/webp">
-									<img class="gallery__image" alt="Image" src="./assets/img/gallery/photo_2025-09-25_17-52-07.webp">
+									<source media="(max-width: 400px)" srcset="./assets/img/gallery/Chor-Kalyna-02-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/gallery/Chor-Kalyna-02-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/gallery/Chor-Kalyna-02-1200.webp" type="image/webp">
+									<img class="gallery__image" alt="Image" src="./assets/img/gallery/Chor-Kalyna-02.webp">
 								</picture>
 							</div>
 							<div class="gallery__image-wrapper">
 								<picture>
-									<source media="(max-width: 400px)" srcset="./assets/img/gallery/Kalyna-11-400.webp" type="image/webp">
-									<source media="(max-width: 800px)" srcset="./assets/img/gallery/Kalyna-11-800.webp" type="image/webp">
-									<img class="gallery__image" alt="Image" src="./assets/img/gallery/Kalyna-11.webp">
+									<source media="(max-width: 400px)" srcset="./assets/img/gallery/Chor-Kalyna-03-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/gallery/Chor-Kalyna-03-600.webp" type="image/webp">
+									<img class="gallery__image" alt="Image" src="./assets/img/gallery/Chor-Kalyna-03.webp">
 								</picture>
 							</div>
 							<div class="gallery__image-wrapper">
-								<img class="gallery__image" src="./assets/img/gallery/%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0.jpg" alt="Image">
+								<picture>
+									<source media="(max-width: 400px)" srcset="./assets/img/gallery/Chor-Kalyna-04-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/gallery/Chor-Kalyna-04-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/gallery/Chor-Kalyna-04-1200.webp" type="image/webp">
+									<img class="gallery__image" alt="Image" src="./assets/img/gallery/Chor-Kalyna-04.webp">
+								</picture>
 							</div>
 							<div class="gallery__image-wrapper">
 								<picture>
-									<source media="(max-width: 400px)" srcset="./assets/img/gallery/photo_2025-09-25_17-45-40-400.webp" type="image/webp">
-									<source media="(max-width: 800px)" srcset="./assets/img/gallery/photo_2025-09-25_17-45-40-800.webp" type="image/webp">
-									<source media="(max-width: 1200px)" srcset="./assets/img/gallery/photo_2025-09-25_17-45-40-1200.webp" type="image/webp">
-									<img class="gallery__image" alt="Image" src="./assets/img/gallery/photo_2025-09-25_17-45-40.webp">
+									<source media="(max-width: 400px)" srcset="./assets/img/gallery/Chor-galery-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/gallery/Chor-galery-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/gallery/Chor-galery-1200.webp" type="image/webp">
+									<img class="gallery__image" alt="Image" src="./assets/img/gallery/Chor-galery.webp">
+								</picture>
+							</div>
+							<div class="gallery__image-wrapper">
+								<picture>
+									<source media="(max-width: 400px)" srcset="./assets/img/article/Conzert-Kalyna-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/article/Conzert-Kalyna-600.webp" type="image/webp">
+									<img class="gallery__image" alt="Image" src="./assets/img/article/Conzert-Kalyna.webp">
+								</picture>
+							</div>
+							<div class="gallery__image-wrapper">
+								<picture>
+									<source media="(max-width: 400px)" srcset="./assets/img/gallery/Chor-Kalyna-garten-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/gallery/Chor-Kalyna-garten-600.webp" type="image/webp">
+									<img class="gallery__image" alt="Image" src="./assets/img/gallery/Chor-Kalyna-garten.webp">
+								</picture>
+							</div>
+							<div class="gallery__image-wrapper">
+								<picture>
+									<source media="(max-width: 400px)" srcset="./assets/img/gallery/Chor-Kalyna-11-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/gallery/Chor-Kalyna-11-600.webp" type="image/webp">
+									<img class="gallery__image" alt="Image" src="./assets/img/gallery/Chor-Kalyna-11.webp">
+								</picture>
+							</div>
+							<div class="gallery__image-wrapper">
+								<picture>
+									<source media="(max-width: 400px)" srcset="./assets/img/gallery/Chor-Kalyna-05-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/gallery/Chor-Kalyna-05-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/gallery/Chor-Kalyna-05-1200.webp" type="image/webp">
+									<img class="gallery__image" alt="Image" src="./assets/img/gallery/Chor-Kalyna-05.webp">
 								</picture>
 							</div>
 						</div>
@@ -517,7 +588,11 @@
 									<article class="topics__item item-topics">
 										<a href="article.html" class="item-topics__category category">Konzerte</a>
 										<a href="article.html" class="item-topics__image">
-											<img src="./assets/img/topics/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82.jpg" alt="image">
+											<picture>
+												<source media="(max-width: 400px)" srcset="./assets/img/article/Conzert-Kalyna-400.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/article/Conzert-Kalyna-600.webp" type="image/webp">
+												<img alt="image" src="./assets/img/article/Conzert-Kalyna.webp">
+											</picture>
 										</a>
 										<div class="item-topics__date">21-09-2020</div>
 										<h4 class="item-topics__title">
@@ -534,7 +609,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -554,7 +629,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -574,7 +649,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -594,7 +669,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -614,7 +689,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -634,7 +709,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -654,7 +729,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -678,7 +753,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -698,7 +773,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -718,7 +793,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -738,7 +813,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -762,7 +837,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -782,7 +857,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -802,7 +877,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -822,7 +897,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -846,7 +921,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -866,7 +941,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -890,7 +965,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -910,7 +985,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -934,7 +1009,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -954,7 +1029,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -978,7 +1053,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -998,7 +1073,7 @@
 										<a href="#" class="item-topics__image">
 											<picture>
 												<source media="(max-width: 400px)" srcset="./assets/img/posters/image-01-400.webp" type="image/webp">
-												<source media="(max-width: 800px)" srcset="./assets/img/posters/image-01-800.webp" type="image/webp">
+												<source media="(max-width: 600px)" srcset="./assets/img/posters/image-01-600.webp" type="image/webp">
 												<source media="(max-width: 1200px)" srcset="./assets/img/posters/image-01-1200.webp" type="image/webp">
 												<img alt="image" src="./assets/img/posters/image-01.webp">
 											</picture>
@@ -1022,7 +1097,7 @@
 					<div class="sponsors__picture">
 						<picture>
 							<source media="(max-width: 400px)" srcset="./assets/img/hero/Sommerkonzert-63-400.webp" type="image/webp">
-							<source media="(max-width: 800px)" srcset="./assets/img/hero/Sommerkonzert-63-800.webp" type="image/webp">
+							<source media="(max-width: 600px)" srcset="./assets/img/hero/Sommerkonzert-63-600.webp" type="image/webp">
 							<source media="(max-width: 1200px)" srcset="./assets/img/hero/Sommerkonzert-63-1200.webp" type="image/webp">
 							<img alt="img" src="./assets/img/hero/Sommerkonzert-63.webp">
 						</picture>
@@ -1103,6 +1178,7 @@
 							<a href="index.html" class="footer__logo logo">
 								<picture>
 									<source media="(max-width: 400px)" srcset="./assets/img/Kalyna-logo-400.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/Kalyna-logo-600.webp" type="image/webp">
 									<img alt="Logo" src="./assets/img/Kalyna-logo.webp">
 								</picture>
 							</a>

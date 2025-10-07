@@ -5270,9 +5270,6 @@ function EffectFade(_ref) {
 function initSliders() {
   if (document.querySelector(".events__slider")) {
     new Swiper(".events__slider", {
-      // <- Вказуємо склас потрібного слайдера
-      // Підключаємо модулі слайдера
-      // для конкретного випадку
       modules: [Navigation, Autoplay, Pagination],
       observer: true,
       observeParents: true,
@@ -5283,81 +5280,22 @@ function initSliders() {
       simulateTouch: true,
       grabCursor: true,
       allowTouchMove: true,
-      //touchRatio: 0,
-      //simulateTouch: false,
-      //loop: true,
-      //preloadImages: false,
-      //lazy: true,
-      // Ефекти
-      // effect: 'fade',
-      // autoplay: {
-      // 	delay: 3000,
-      // 	disableOnInteraction: false,
-      // },
       // Пагінація
       pagination: {
         el: ".swiper-pagination",
         clickable: true,
         dynamicBullets: true
       },
-      // Скроллбар
-      /*
-      scrollbar: {
-      	el: '.swiper-scrollbar',
-      	draggable: true,
-      },
-      */
       // Кнопки "вліво/вправо"
-      // navigation: {
-      // 	prevEl: '.swiper-button-prev',
-      // 	nextEl: '.swiper-button-next',
-      // },
-      /*
-      // Брейкпоінти
-      breakpoints: {
-      	640: {
-      		slidesPerView: 1,
-      		spaceBetween: 0,
-      		autoHeight: true,
-      	},
-      	768: {
-      		slidesPerView: 2,
-      		spaceBetween: 20,
-      	},
-      	992: {
-      		slidesPerView: 3,
-      		spaceBetween: 20,
-      	},
-      	1268: {
-      		slidesPerView: 4,
-      		spaceBetween: 30,
-      	},
-      },
-      */
-      // breakpoints: {
-      // 	320: {
-      // 		slidesPerView: 1,
-      // 		spaceBetween: 10,
-      // 	},
-      // 	768: {
-      // 		slidesPerView: 2.2,
-      // 		spaceBetween: 10,
-      // 	},
-      // 	992: {
-      // 		slidesPerView: 3.5,
-      // 	},
-      // 	1024: {
-      // 		slidesPerView: 3,
-      // 		spaceBetween: 15,
-      // 	},
-      // },
-      // Події
-      on: {}
+      navigation: {
+        prevEl: ".events__swiper-button-prev",
+        nextEl: ".events__swiper-button-next"
+      }
     });
   }
   if (document.querySelector(".hero__slider") && window.innerWidth > 767.98) {
     new Swiper(".hero__slider", {
-      modules: [Pagination, Autoplay, EffectFade],
+      modules: [Navigation, Pagination, Autoplay, EffectFade],
       slidesPerView: 1,
       loop: true,
       speed: 800,
@@ -5370,6 +5308,10 @@ function initSliders() {
         el: ".hero__swiper-pagination",
         clickable: true,
         dynamicBullets: true
+      },
+      navigation: {
+        prevEl: ".hero__swiper-button-prev",
+        nextEl: ".hero__swiper-button-next"
       }
     });
   }
